@@ -68,10 +68,24 @@ def main():
 
         balance += checkout
         
-        play_again = input("Do you wanna play again? (Y/N)").lower()
+        game = True
+        
 
-        if play_again != "y":
-            break
+        while game:
+            playAgain = input("Do you wanna play again? (Y/N)").lower()
+            if  playAgain.isdigit():
+               print("Enter \"y\" for yes and \"n\" for no")
+               break
+            else:
+                if playAgain != 'y':        
+                    continue
+                else:
+                    game = False
+
+
+            
+
+      
     print("==========================================")
     print(f"Game over Your final balance is {balance}")
     print("==========================================")
